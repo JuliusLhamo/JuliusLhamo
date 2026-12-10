@@ -59,6 +59,6 @@ I'm an AI Master's student at the **University of Zurich**, with a background in
 
 - **Website & Docs:** [amortia.cloud](https://amortia.cloud) · [Brand Kit](https://amortia.cloud/brand/brand-kit.html)
 - **GitHub Org:** [`github.com/amortia`](https://github.com/amortia)
-- **Email:** [julius@amortia.cloud](mailto:julius@amortia.cloud)
+- **Email:** [julius@amortia.cloud](mailto:julius.landes@amortia.cloud)
 - **LinkedIn:** [Julius Landes](https://linkedin.com/in/juliuslandes)
 - **Languages:** German (Native), English (C1)
